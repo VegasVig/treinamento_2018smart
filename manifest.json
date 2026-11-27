@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Treinamento AMT 2018 — Vegas",
-  "short_name": "AMT 2018",
-  "description": "Treinamento Vegas da central de alarme Intelbras AMT 2018: instalação, zonas, programação e monitoramento.",
+  "name": "Treinamento AMT 2018 E Smart — Vegas",
+  "short_name": "AMT 2018 E Smart",
+  "description": "Treinamento Vegas da central de alarme Intelbras AMT 2018 E Smart: instalação, zonas, sem fio, comunicação e programação.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
